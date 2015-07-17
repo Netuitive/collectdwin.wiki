@@ -24,9 +24,9 @@ All the configuration elements for CollectdWin should be within CollectdWinConfi
 | Interval | Yes | 60 | Metric collection frequency (seconds)  |
 | Hostname | No | Blank | Leave blank to use machine name |
 | StoreRates | Yes | False | If True, COUNTER, DERIVE and ABSOLUTE values sources are converted to GAUGE values)|
-| Timeout | Yes | 120 | If a metric was not updated within Timeout seconds, then it is considered missing and it is removed from the internal cache, default is 120 seconds. |
+| Timeout | Yes | 120 | If StoreRates is True, metrics that are not updated within this period are removed from the internal cache |
 
-Plugins
+### Plugins
 
 Enable the plugins you want in the PluginRegistry section. Be sure also to disable the ones you don't want.
 See
