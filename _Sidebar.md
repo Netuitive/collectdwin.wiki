@@ -9,7 +9,7 @@
 * Read Plugins
  * [Windows Performance Counter plugin](Windows-Performance-Counter-plugin)
  * [Windows Attributes plugin](Windows-Attributes-plugin)
- * [Read StatsD plugin](StatsD-plugin)
+ * [Read StatsD plugin](Read-StatsD-plugin)
 * Write Plugins
  * [Write Netuitive plugin](Write-Netuitive-plugin)
  * [Writes Statsd plugin](Write-Statsd-plugin)
