@@ -1,22 +1,36 @@
-# Introduction
-CollectdWin is a MS Windows service which collects, aggregates and publishes both application and system metrics periodically. These application and system metrics can be used for performance analysis and capacity planning. CollectdWin is very similar to Collectd (https://collectd.org). It was developed because Collectd does not support Windows.
+## Installation
+ 
+Download the latest version and execute the MSI installer. This will create a CollectdWin service.
 
-# Components
+## Configuration
+The configuration file can be found in one of these folders (depending on the build):
+* C:\Program Files\CollectdWin\CollectdWinService.exe.config
+* C:\Program Files (x86)\CollectdWin\CollectdWinService.exe.config
 
-[[images/CollectdWinComponents.jpg]]
+Restart the CollectdWin service for changes to take effect. If the service fails to start it is most likely that there is a mistake in the configuration file. See troubleshooting below.
 
-## Plugins
-Everything in CollectdWin is done via plugins. There are two types of plugins, read and write plugins. Read plugin's role is to collect metrics, for example: StatsdPlugin and WindowsPerformanceCounterPlugin. Write plugin's role is to publish metrics, for example: AmqpPlugin and ConsolePlugin. New plugins can be developed very easily.
+All the configuration elements for CollectdWin should be within CollectdWinConfig section
 
-## PluginRegistry
-The plugin registry maintains a catalog of plugins and it is responsible for creating a plugin instance.
+### General settings
 
-## MetricsCollector
-The metrics collector is the core module that manages plugins, threads and an internal queue. The metrics collector component is responsible for the following:
-* loads configuration information from app.config
-* creates a queue that is used by reader and writer threads
-* configures and starts all reader and writer plugins
-* creates and starts three threads : aggregatorThread, readThread and writeThread
+<GeneralSettings Interval="30" Timeout="120" StoreRates="false" Hostname=""/>
 
-## Aggregator
-CollectdWin supports four data types (gauge, counter, derive and absolute) like [Collectd data types](https://collectd.org/wiki/index.php/Data_source). Aggregator converts COUNTER, DERIVE and ABSOLUTE values to rates (GAUGE). This feature can be enabled via StoreRates property in [general settings](Getting-started#general-settings).
+| Name  | Required? | Default | Description  | 
+|---|---|---|---|
+| Interval | Yes | 60 | Metric collection frequency (seconds)  |
+| Hostname | No | Blank | Leave blank to use machine name |
+| StoreRates | Yes | False | If True, COUNTER, DERIVE and ABSOLUTE values sources are converted to GAUGE values)|
+| Timeout | Yes | 120 | If StoreRates is True, metrics that are not updated within this period are removed from the internal cache |
+
+### Plugins
+
+Enable the plugins you want in the PluginRegistry section. Be sure also to disable the ones you don't want.
+See [Plugins](Plugins) 
+ 
+
+## Troubleshooting
+Logs are written to C:\ProgramData\CollectdWin\CollectdWin.log by default.
+Errors are written to the Event Log.
+You can adjust the log file level by editing this line near the end of the configuration file:
+     
+      <logger name="*" writeTo="default" minlevel="[Trace/DebugInfo/Warn/Error/Fatal]" />
