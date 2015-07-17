@@ -1,15 +1,9 @@
-**Overview**
-* [Introduction](Home#introduction)
-* [Components](Home#components)
 
 **Getting started**
 * [Download](Getting-started#download)
-* [Install](Getting-started#install)
-* [Configure](Getting-started#configure)
-  * [General settings](Getting-started#general-settings)
-  * [Load plugins](Getting-started#load-plugins)
-  * [Logging](Getting-started#logging)
-* [Start and Stop](Getting-started#start-and-stop)
+* [Installation](Getting-started#installation)
+* [Configuration](Getting-started#configuration)
+* [Troubleshooting](Getting-started#troubleshooting)
 
 **Plugins**
 * [Read Plugins](Plugins#read_plugins)
