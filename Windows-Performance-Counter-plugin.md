@@ -1,9 +1,6 @@
 ## Windows Performance Counter plugin 
-Microsoft Windows provides a very good metric framework.  It provides access to it's metric values via the PerformanceCounter component under the System.Diagnostics namespace. This plugin use  the Windows PerformanceCounter component to collect the configured metrics. Collected metric values can be scaled up or down, for example if the Windows metric vlaue is in bytes, it can be converted to kilo-bytes by setting the scale down factor to 1024.
-
-app.config comes with a few standard performance counters(eg: cpu, memory, swap, file I/O, disk), for a complete list of metric values, refer to the [Windows Performance Counters](https://technet.microsoft.com/en-us/library/cc783073(v=ws.10).aspx)
-
-Collectd (Unix version) has some meta data (plugin name, plugin instance, type, type instance) for each metric. Each performance counter can be mapped to it's Collectd equivalent meta data via configuration. 
+This plugin use  the Windows PerformanceCounter component to collect the configured metrics. 
+The unix version of Collectd has meta data (plugin name, plugin instance, type, type instance) for each metric. Each performance counter can be mapped to its Collectd equivalent meta data via configuration. 
 
 ### Configuration
 ```xml
@@ -19,10 +16,10 @@ Collectd (Unix version) has some meta data (plugin name, plugin instance, type, 
 ### Properties
 Name|Description
 -------------|------------
-Category | The name of the performance counter category (performance object) with which this performance counter is associated.
+Category | The name of the performance counter category
 Name | Comma separated performance counter names
-Instance | Some performance counters have multiple instances, for example category "LogicalDisk" has an instance for every file system. Either an instance name can be provided or "*" for all instances
+Instance | This can be set to a specific instance or a regular expression to filter the instances. Some counter categories do not have instances in which case this should be left blank.
 CollectdPlugin | Collectd plugin name 
-CollectdPluginInstance | Collectd plugin instance name. For multi-instance performance counter, if above "Instance" field is "*", then this field will be copied over from actual "Instance" value
-CollectdType | Collectd type name, this field should be already defined in [types.db](../blob/master/src/CollectdWinService/TypesDB.cs)
-CollectdTypeInstance | Collectd type instance
+CollectdPluginInstance | Where the configuration is for a single instance this value can be used to override the instance name. Where there are multiple instances this value is automatically set for each instance
+CollectdType | Metric type and units. This must be a value in types.db (found in the deployment folder).
+CollectdTypeInstance | Name for the metric instance
