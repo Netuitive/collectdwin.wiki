@@ -1,5 +1,5 @@
 
-**Getting started**
+**Home**
 * [Download](Home#download)
 * [Installation](Home#installation)
 * [Configuration](Home#configuration)
