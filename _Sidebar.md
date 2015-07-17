@@ -2,7 +2,7 @@
 **Getting started**
 * [Download](Home#download)
 * [Installation](Home#installation)
-* [Configuration]Home#configuration)
+* [Configuration](Home#configuration)
 * [Troubleshooting](Home#troubleshooting)
 
 **Plugins**
