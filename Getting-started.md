@@ -2,7 +2,7 @@
  
 Download the latest version and execute the MSI installer. This will create a CollectdWin service.
 
-## Configure
+## Configuration
 The configuration file can be found in one of these folders (depending on the build):
 * C:\Program Files\CollectdWin\CollectdWinService.exe.config
 * C:\Program Files (x86)\CollectdWin\CollectdWinService.exe.config
