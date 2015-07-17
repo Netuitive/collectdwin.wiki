@@ -29,7 +29,7 @@ All the configuration elements for CollectdWin should be within CollectdWinConfi
 ### Plugins
 
 Enable the plugins you want in the PluginRegistry section. Be sure also to disable the ones you don't want.
-See
+See [Plugins]
  
 
 ## Troubleshooting
