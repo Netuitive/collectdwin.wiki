@@ -1,9 +1,9 @@
 
 **Getting started**
-* [Download](Getting-started#download)
-* [Installation](Getting-started#installation)
-* [Configuration](Getting-started#configuration)
-* [Troubleshooting](Getting-started#troubleshooting)
+* [Download](Home#download)
+* [Installation](Home#installation)
+* [Configuration]Home#configuration)
+* [Troubleshooting](Home#troubleshooting)
 
 **Plugins**
 * Read Plugins
