@@ -1,6 +1,6 @@
-## StatsD plugin
+## Read StatsD plugin
 
-The StatsD plugin implements the [StatsD network protocol](https://github.com/etsy/statsd/blob/master/docs/metric_types.md#statsd-metric-types). It listens on a UDP port and receives metrics from applications. This plugin supports the following four event types:
+The Read StatsD plugin implements the [StatsD network protocol](https://github.com/etsy/statsd/blob/master/docs/metric_types.md#statsd-metric-types). It listens on a UDP port and receives metrics from applications. This plugin supports the following four event types:
 ### Gauges
 A gauge is an instantaneous measurement of a value, like the gas gauge in a car. It differs from a counter by being calculated at the client rather than the server. 
 ```
