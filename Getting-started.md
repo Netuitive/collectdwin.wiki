@@ -11,10 +11,6 @@ Restart the CollectdWin service for changes to take effect. If the service fails
 
 All the configuration elements for CollectdWin should be within CollectdWinConfig section
 
-<CollectdWinConfig>
- ...
-</CollectdWinConfig>
-
 ### General settings
 
 <GeneralSettings Interval="30" Timeout="120" StoreRates="false" Hostname=""/>
