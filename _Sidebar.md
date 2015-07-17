@@ -1,11 +1,11 @@
 
-**Home**
+**[Home](Home_**
 * [Download](Home#download)
 * [Installation](Home#installation)
 * [Configuration](Home#configuration)
 * [Troubleshooting](Home#troubleshooting)
 
-**Plugins**
+**[Plugins](Plugins)**
 * Read Plugins
  * [Windows Performance Counter plugin](Windows-Performance-Counter-plugin)
  * [Windows Attributes plugin](Windows-Attributes-plugin)
