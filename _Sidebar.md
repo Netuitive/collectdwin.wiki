@@ -1,5 +1,5 @@
 
-**[Home](Home_**
+**[Home](Home)**
 * [Download](Home#download)
 * [Installation](Home#installation)
 * [Configuration](Home#configuration)
