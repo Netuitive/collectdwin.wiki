@@ -1,6 +1,6 @@
 ## Installation
  
-Download the latest version and execute the MSI installer from [releases](../../releases). This will create a CollectdWin service.
+Download the latest version and execute the MSI installer from [releases](../releases). This will create a CollectdWin service.
 
 ## Configuration
 The configuration file can be found in one of these folders (depending on the build):
