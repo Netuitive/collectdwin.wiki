@@ -10,4 +10,4 @@ To configure it you must setup a 'custom' data source in Netuitive and copy the 
 Name |Description
 ----|------------
 Url |Netuitive Cloud ingest API URL
-PayloadSize |The number of metrics that are batched into a single POST. Set to -1 to send all at once
+PayloadSize | (Optional) The number of metrics that are batched into a single POST. Set to -1 to send all at once. Defaults to 25.
