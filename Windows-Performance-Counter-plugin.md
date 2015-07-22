@@ -23,3 +23,5 @@ CollectdPlugin | Collectd plugin name
 CollectdPluginInstance | Where the configuration is for a single instance this value can be used to override the instance name. Where there are multiple instances this value is automatically set for each instance
 CollectdType | Metric type and units. This must be a value in types.db (found in the deployment folder).
 CollectdTypeInstance | Name for the metric instance
+Multiplier | (Optional) Float scale factor to be applied to the value
+DecimalPlaces | (Optional) Integer number of decimal places for rounding
