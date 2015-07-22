@@ -4,7 +4,7 @@ The metric buckets are named as follows:
 
       [Prefix].[Hostname].[CollectdPlugin].[CollectdPluginInstance].[CollectdTypeInstance]
 
-Where CollectdPlugin, CollectdPluginInstance and CollectdTypeInstance are configured in the Windows Performance Counter plugin.
+Where CollectdPlugin, CollectdPluginInstance and CollectdTypeInstance are configured in the [Windows Performance Counter plugin](Windows-Performance-Counter-plugin).
 Prefix is optional (see below) and CollectdPluginInstance may be dropped if there is no instance name.
 
 ## Configuration
