@@ -17,3 +17,5 @@ Name |Description
 ----|------------
 Url |Netuitive Cloud ingest API URL
 PayloadSize | (Optional) The number of metrics that are batched into a single POST. Set to -1 to send all at once. Defaults to 25.
+Location | (Optional) Sets element location attribute
+Type | (Optional) Overrides the element type in Netuitive (defaults to WINSRV)
