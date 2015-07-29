@@ -7,7 +7,7 @@ The unix version of Collectd has meta data (plugin name, plugin instance, type, 
 <WindowsPerformanceCounters>
    <Counters>
       <Counter Category="Processor" Name="% Idle Time" Instance="_Total" CollectdPlugin="aggregation" CollectdPluginInstance="cpu-average" CollectdType="cpu" CollectdTypeInstance="idle" />
-      <Counter Category="LogicalDisk" Name="% Free Space" Instance="*" CollectdPlugin="df" CollectdType="percent_bytes" CollectdTypeInstance="free" />
+      <Counter Category="LogicalDisk" Name="% Free Space" Instance=".*" CollectdPlugin="df" CollectdType="percent_bytes" CollectdTypeInstance="free" />
       <Counter Category="Network Interface" Name="Packets Received/Sec,Packets Sent/Sec" Instance="*" CollectdPlugin="interface" CollectdType="if_packets" CollectdTypeInstance="" />
    </Counters>
 </WindowsPerformanceCounters>
