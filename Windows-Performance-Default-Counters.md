@@ -1,4 +1,7 @@
 ### Default System Counters
+
+Any of the metrics can be disabled or adjusted to filter for specific instances. Any other counters listed in windows performance monitor can be added.
+
 |Category|Instance|Name|Representation in Netuitive |
 |:---|:---|:---|:---|
 |Processor|.*|% Processor Time|processor.**number**.percent_processor_time|
@@ -55,5 +58,3 @@ If SQL Server is not installed these counters are ignored when the configuration
 |SQLServer:Buffer Manager|n/a|Buffer cache hit ratio|sql_server.buffer_cache_hit_ratio|
 |SQLServer:Buffer Manager|n/a|Page&nbsp;life&nbsp;expectancy|sql_server.page_life_expectancy|
 |SQLServer:SQLServer:Access Methods|n/a|Page splits/sec|sql_server.page_splits_per_sec|
-
-Any of the metrics can be disabled or adjusted to filter for specific instances. Any other counters listed in windows performance monitor can be added.
