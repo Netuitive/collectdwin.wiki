@@ -36,7 +36,7 @@
 |Network Interface|.*|Bytes Total/sec |network_interface.**name**.bytes_total_per_sec |
 |Network Interface|.*|Bytes Sent/sec |network_interface.**name**.bytes_sent_per_sec |
 |Network Interface|.*|Bytes Received/sec |network_interface.**name**.bytes_received_per_sec |
-|Network Interface|.*|Current Bandwidth |network_interface.**name**.current_bandwidth |
+|Network&nbsp;Interface|.*|Current Bandwidth |network_interface.**name**.current_bandwidth |
 
 ### Default SQL Server Counters
 The following SQL Server counters are enabled by default as an example of collecting application metrics.
