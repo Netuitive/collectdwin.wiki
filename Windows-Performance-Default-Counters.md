@@ -32,7 +32,7 @@ Any of the metrics can be disabled or adjusted to filter for specific instances.
 |Logical Disk|.*|Free Megabytes |logical_disk.**id**.megabytes_free |
 |Logical Disk|.*|Avg. Disk Queue Length |logical_disk.**id**.avg_queue_length |
 |Network Interface|.*|Packets Received/Sec |network_interface.**name**.packets_received_per_sec |
-|Network Interface|.*|Packets Sent/Sec"|network_interface.**name**.packets_sent_per_sec |
+|Network Interface|.*|Packets Sent/Sec|network_interface.**name**.packets_sent_per_sec |
 |Network Interface|.*|Output Queue Length |network_interface.**name**.output_queue_length |
 |Network Interface|.*|Packets Received Errors |network_interface.**name**.packets_received_errors |
 |Network Interface|.*|Packets&nbsp;Outbound&nbsp;Errors|network_interface.**name**.packets_outbound_errors |
