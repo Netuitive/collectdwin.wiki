@@ -2,9 +2,10 @@
 This plugin reads non-numeric attributes of the server.
 It is specifically intended for use with the Write Netuitive plugin and other write plugins do not process the values it collects.
 
-The plugin gets the following attributes:
-| Name | Description| 
-|---|---|
+The plugin gets the following attributes by default:
+
+|Name |Description| 
+|:---|:---|
 | os | The operating system version |
 | cpus | The number of CPUs | 
 | ram | Total system RAM |
