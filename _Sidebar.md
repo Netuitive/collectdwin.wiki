@@ -8,6 +8,7 @@
 **[Plugins](Plugins)**
 * Read Plugins
  * [Windows Performance Counter plugin](Windows-Performance-Counter-plugin)
+   * [Default counters](Windows-Performance-Default-Counters)
  * [Windows Attributes plugin](Windows-Attributes-plugin)
  * [Read StatsD plugin](Read-StatsD-plugin)
 * Write Plugins
