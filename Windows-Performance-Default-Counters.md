@@ -1,6 +1,4 @@
 ### Default System Counters
-The following windows system performance counters are enabled by default
-
 |Category|Instance|Performance Counter|Representation in Netuitive |
 |:---|:---|:---|:---|
 |Processor|.*|% Processor Time|processor.**number**.percent_processor_time|
