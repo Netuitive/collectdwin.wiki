@@ -1,5 +1,5 @@
 ### Default System Counters
-|Category|Instance|Performance Counter|Representation in Netuitive |
+|Category|Instance|Name|Representation in Netuitive |
 |:---|:---|:---|:---|
 |Processor|.*|% Processor Time|processor.**number**.percent_processor_time|
 |Processor|.*|% Idle Time|processor.**number**.percent_idle_time|
