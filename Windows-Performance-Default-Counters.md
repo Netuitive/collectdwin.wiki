@@ -32,7 +32,7 @@
 |Network Interface|.*|Packets Sent/Sec"|network_interface.**name**.packets_sent_per_sec |
 |Network Interface|.*|Output Queue Length |network_interface.**name**.output_queue_length |
 |Network Interface|.*|Packets Received Errors |network_interface.**name**.packets_received_errors |
-|Network Interface|.*|Packets Outbound Errors|network_interface.**name**.packets_outbound_errors |
+|Network Interface|.*|Packets&nbsp;Outbound&nbsp;Errors|network_interface.**name**.packets_outbound_errors |
 |Network Interface|.*|Bytes Total/sec |network_interface.**name**.bytes_total_per_sec |
 |Network Interface|.*|Bytes Sent/sec |network_interface.**name**.bytes_sent_per_sec |
 |Network Interface|.*|Bytes Received/sec |network_interface.**name**.bytes_received_per_sec |
