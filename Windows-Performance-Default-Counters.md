@@ -21,7 +21,7 @@
 |Paging File|n/a |% Usage |memory.page_file_percent_used|
 |Physical Disk|.*|Avg. Disk Queue Length |physical_disk.**id**.avg_queue_length|
 |Physical Disk|.*|Avg. Disk Read Queue Length |physical_disk.**id**.avg_read_queue_length |
-|Physical Disk|.*|Avg. Disk Write Queue Length |physical_disk.**id**.avg_write_queue_length |
+|Physical Disk|.*|Avg.&nbsp;Disk&nbsp;Write&nbsp;Queue&nbsp;Length |physical_disk.**id**.avg_write_queue_length |
 |Physical Disk|.*|% Idle Time |physical_disk.**id**.idle_time |
 |Physical Disk|.*|Avg. Disk sec/Read|physical_disk.**id**.avg_sec_per_read |
 |Physical Disk|.*|Avg. Disk sec/Write |physical_disk.**id**.avg_sec_per_write |
