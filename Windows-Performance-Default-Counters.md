@@ -6,7 +6,7 @@
 |Processor|.*|% Privileged Time|processor.**number**.percent_privileged_time|
 |Processor|.*|% User Time|processor.**number**.percent_user_time|
 |Processor|.*|% Interrupt Time|processor.**number**.percent_interrupt_time|
-|System|n/a |Processor Queue Length|system.processor_queue_length|
+|System|n/a |Processor&nbsp;Queue&nbsp;Length|system.processor_queue_length|
 |System|n/a |Context Switches/sec|system.context_switches_per_sec|
 |System|n/a |Processes|system.processes|
 |System|n/a |System Calls/sec|system.system_calls_per_sec|
@@ -49,11 +49,11 @@ If SQL Server is not installed these counters are ignored when the configuration
 |SQLServer:General Statistics|n/a|Processes Blocked|sql_server.processes_blocked|
 |SQLServer:Locks|_Total|Lock Waits/sec|sql_server.total_lock_waits_per_sec|
 |SQLServer:SQL Statistics|n/a|Batch Requests/sec|sql_server.batch_requests_per_sec|
-|SQLServer:SQL Statistics|n/a|SQL Compilations/sec|sql_server.sql_compilations_per_sec|
+|SQLServer:SQL Statistics|n/a|SQL&nbsp;Compilations/sec|sql_server.sql_compilations_per_sec|
 |SQLServer:SQL Statistics|n/a|SQL Re-Compilations/sec|sql_server.sql_recompilations_per_sec|
 |SQLServer:Buffer Manager|n/a|Checkpoint pages/sec|sql_server.checkpoint_pages_per_sec|
 |SQLServer:Buffer Manager|n/a|Buffer cache hit ratio|sql_server.buffer_cache_hit_ratio|
-|SQLServer:Buffer Manager|n/a|Page life expectancy|sql_server.page_life_expectancy|
+|SQLServer:Buffer Manager|n/a|Page&nbsp;life&nbsp;expectancy|sql_server.page_life_expectancy|
 |SQLServer:SQLServer:Access Methods|n/a|Page splits/sec|sql_server.page_splits_per_sec|
 
 Any of the metrics can be disabled or adjusted to filter for specific instances. Any other counters listed in windows performance monitor can be added.
