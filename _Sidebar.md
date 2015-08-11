@@ -3,6 +3,7 @@
 * [Download](Home#download)
 * [Installation](Home#installation)
 * [Configuration](Home#configuration)
+* [Getting Started With Netuitive](Getting-Started-With-Netuitive)
 * [Troubleshooting](Home#troubleshooting)
 
 **[Plugins](Plugins)**
