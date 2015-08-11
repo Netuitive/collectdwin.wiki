@@ -1,4 +1,4 @@
-## Getting started with Netuitive
+## Setup
  
 1. Go to [releases](../releases) and download the latest version of the MSI for your environment
 2. Execute the MSI installer. This will create a CollectdWin service.
