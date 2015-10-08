@@ -4,6 +4,7 @@
 * [Installation](Home#installation)
 * [Configuration](Home#configuration)
 * [Getting Started With Netuitive](Getting-Started-With-Netuitive)
+* [Proxy Configuration](Proxy-Configuration)
 * [Troubleshooting](Home#troubleshooting)
 
 **[Plugins](Plugins)**
