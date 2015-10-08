@@ -11,7 +11,8 @@
          <WriteNetuitive Url="https://api.app.netuitive.com/ingest/{apikey}" />
 
 5. Replace {apikey} with the API key with your key generated in Netuitive.
-6. Restart the CollectdWin service for changes to take effect. After a few minutes you should see metrics arriving in Netuitive. 
+6. If you have a web proxy you may need to configure the agent to use it - see [Proxy Configuration](Proxy-Configuration)
+7. Restart the CollectdWin service for changes to take effect. After a few minutes you should see metrics arriving in Netuitive. 
 
 ## Next steps
 The default metrics sent to Netuitive are listed [here](Windows-Performance-Default-Counters).
