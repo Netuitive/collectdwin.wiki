@@ -1,5 +1,5 @@
 ### Read Plugins
-* [Read Windows Performance Counter plugin](Read-Windows-Performance-Countesr-plugin)
+* [Read Windows Performance Counters plugin](Read-Windows-Performance-Counters-plugin)
 * [Read Windows Attributes plugin](Windows-Attributes-plugin)
 * [Read Windows Events plugin](Read-Windows-Events-plugin)
 * [Read StatsD plugin](Read-StatsD-plugin)
