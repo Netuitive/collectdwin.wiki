@@ -4,7 +4,7 @@ The unix version of Collectd has meta data (plugin name, plugin instance, type, 
 
 ### Configuration
 ```xml
-<WindowsPerformanceCounters>
+<WindowsPerformanceCounters ReloadInterval="3600">
    <Counters>
       <Counter Category="Processor" Name="% Idle Time" Instance="_Total" CollectdPlugin="aggregation" CollectdPluginInstance="cpu-average" CollectdType="cpu" CollectdTypeInstance="idle" />
       <Counter Category="LogicalDisk" Name="% Free Space" Instance=".*" CollectdPlugin="df" CollectdType="percent_bytes" CollectdTypeInstance="free" />
@@ -16,6 +16,7 @@ The unix version of Collectd has meta data (plugin name, plugin instance, type, 
 ### Properties
 Name|Description
 -------------|------------
+ReloadInterval | The period in seconds before rescanning for new/changed instances (defaults to 3600)
 Category | The name of the performance counter category
 Name | Comma separated performance counter names
 Instance | This can be set to a specific instance or a regular expression to filter the instances. Some counter categories do not have instances in which case this should be left blank.
