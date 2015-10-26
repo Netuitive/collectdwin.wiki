@@ -1,4 +1,4 @@
-## Read Windows Performance Counter plugin 
+## Read Windows Performance Counters plugin 
 This plugin use  the Windows PerformanceCounter component to collect the configured metrics. 
 The unix version of Collectd has meta data (plugin name, plugin instance, type, type instance) for each metric. Each performance counter can be mapped to its Collectd equivalent meta data via configuration. 
 
