@@ -18,5 +18,5 @@
  * [Write Netuitive](Write-Netuitive-plugin)
  * [Write Statsd](Write-Statsd-plugin)
  * [Write HTTP](Write-HTTP-plugin)
- * [Write AMQP](AMQP-plugin)
+ * [Write AMQP](Write-AMQP-plugin)
  * [Write Console](console-plugin)
