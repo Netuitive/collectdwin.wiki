@@ -37,4 +37,4 @@ Logs are written to C:\ProgramData\CollectdWin\CollectdWin.log by default.
 Errors are written to the Event Log.
 You can adjust the log file level by editing this line near the end of the application configuration file:
      
-      <logger name="*" writeTo="default" minlevel="[Trace/DebugInfo/Warn/Error/Fatal]" />
+      <logger name="*" writeTo="default" minlevel="[Trace/Debug/Info/Warn/Error/Fatal]" />
