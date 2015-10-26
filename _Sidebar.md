@@ -9,7 +9,7 @@
 
 **[Plugins](Plugins)**
 * Read Plugins
- * [Windows Performance Counters](Windows-Performance-Counter-plugin)
+ * [Windows Performance Counters](Read-Windows-Performance-Counters-plugin)
    * [Default counters](Windows-Performance-Default-Counters)
  * [Read Windows Attributes](Windows-Attributes-plugin)
  * [Read Windows Events](Read-Windows-Events-Plugin)
