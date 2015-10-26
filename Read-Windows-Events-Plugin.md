@@ -1,4 +1,4 @@
-## Windows Events plugin 
+## Read Windows Events plugin 
 This plugin reads from the windows event logs of the server.
 It is specifically intended for use with the Write Netuitive plugin and other write plugins do not process the values it collects.
 
