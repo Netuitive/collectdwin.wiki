@@ -1,11 +1,11 @@
-## AMQP plugin
+## Write AMQP plugin
 The Advanced Message Queuing Protocol (AMQP) is an open standard application layer protocol for message-oriented middleware. AMQP plugin publishes metrics to the configured message broker in JSON format.
 
 ## Configuration
 ```xml
-<Amqp>
+<WriteAmqp>
    <Publish Name="amqpPublisher" Host="localhost" Port="14504" VirtualHost="vhost" User="user" Password="abc" Exchange="exchange" RoutingKeyPrefix="collectd" />
-</Amqp>
+</WriteAmqp>
 ```
 ### Properties
 Name |Description
