@@ -11,11 +11,12 @@
 * Read Plugins
  * [Windows Performance Counters](Windows-Performance-Counter-plugin)
    * [Default counters](Windows-Performance-Default-Counters)
- * [Windows Attributes](Windows-Attributes-plugin)
+ * [Read Windows Attributes](Windows-Attributes-plugin)
+ * [Read Windows Events](Read-Windows-Events-Plugin)
  * [Read StatsD](Read-StatsD-plugin)
 * Write Plugins
  * [Write Netuitive](Write-Netuitive-plugin)
  * [Write Statsd](Write-Statsd-plugin)
  * [Write HTTP](Write-HTTP-plugin)
- * [AMQP](AMQP-plugin)
- * [Console](console-plugin)
+ * [Write AMQP](AMQP-plugin)
+ * [Write Console](console-plugin)
