@@ -1,16 +1,16 @@
-## Windows Performance Counter plugin 
+## Read Windows Performance Counter plugin 
 This plugin use  the Windows PerformanceCounter component to collect the configured metrics. 
 The unix version of Collectd has meta data (plugin name, plugin instance, type, type instance) for each metric. Each performance counter can be mapped to its Collectd equivalent meta data via configuration. 
 
 ### Configuration
 ```xml
-<WindowsPerformanceCounters ReloadInterval="3600">
+<ReadWindowsPerfCounters ReloadInterval="3600">
    <Counters>
       <Counter Category="Processor" Name="% Idle Time" Instance="_Total" CollectdPlugin="aggregation" CollectdPluginInstance="cpu-average" CollectdType="cpu" CollectdTypeInstance="idle" />
       <Counter Category="LogicalDisk" Name="% Free Space" Instance=".*" CollectdPlugin="df" CollectdType="percent_bytes" CollectdTypeInstance="free" />
       <Counter Category="Network Interface" Name="Packets Received/Sec,Packets Sent/Sec" Instance="*" CollectdPlugin="interface" CollectdType="if_packets" CollectdTypeInstance="" />
    </Counters>
-</WindowsPerformanceCounters>
+</ReadWindowsPerfCounters >
 ```
 
 ### Properties
