@@ -24,7 +24,7 @@ uniques:765|s
 
 ## Configuration
 ```xml
-<Statsd Host="localhost" Port="8125">
+<ReadStatsd Host="localhost" Port="8125">
    <DeleteCache Counters="true" Timers="true" Gauges="true" Sets="true" />
    <Timer Lower="true" Upper="true" Sum="true" Count="true">
       <Percentiles>
@@ -32,7 +32,7 @@ uniques:765|s
          <Percentile Value="95.0" />
       </Percentiles>
    </Timer>
-</Statsd>
+</ReadStatsd>
 ```
 ### Properties
 Name|Description
