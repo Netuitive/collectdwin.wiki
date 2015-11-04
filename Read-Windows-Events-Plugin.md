@@ -7,9 +7,9 @@ Events can be configured in the ReadWindowsEvents section of the configuration:
 ```xml
 <ReadWindowsEvents>
   <Events>
-    <Event Log="System" Provider="Service Control Manager" MaxLevel="WARN" />
-    <Event Log="System" Provider="Service Control Manager" MaxLevel="INFO" FilterExp="^(?!The WMI)" />
-    <Event Log="Application" Provider="" MaxLevel="WARN"/>
+    <Event Log="System" Source="Service Control Manager" MaxLevel="WARN" />
+    <Event Log="System" Source="Service Control Manager" MaxLevel="INFO" FilterExp="^(?!The WMI)" />
+    <Event Log="Application" Source="" MaxLevel="WARN"/>
   </Events>
 </ReadWindowsEvents>
 ```
@@ -18,6 +18,6 @@ Events can be configured in the ReadWindowsEvents section of the configuration:
 Value | Description
 ------|-----------------
 Log | (Required) The windows log (e.g., Application, System, Security)
-Provider | (Required) The provider of the event (this is the source field in event viewer). Can be left blank for any provider.
+Source | (Required) The source of the event (this is the source field in event viewer). Can be left blank for any source.
 MaxLevel | (Required) The maximum log level to collect. In ascending order these are CRITICAL, ERROR, WARN, INFO and DEBUG
 FilterExp | (Optional) A regular expression applied to the log message. Messages that don't match are disregarded
