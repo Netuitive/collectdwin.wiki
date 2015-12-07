@@ -8,12 +8,14 @@ The plugin gets the following attributes by default:
 |:---|:---|
 | os | The operating system version |
 | cpus | The number of CPUs | 
-| ram | Total system RAM |
+| ram bytes | Total system RAM |
+
+If the server is hosted on an AWS EC2, setting the ReadEC2InstanceMetadata attribute to "true" will read metadata from the host EC2 instance as attributes (such as instanceId, instanceType etc) and also records the relationship between the two elements in Netuitive.
 
 In addition, any environment variable can be read as an attribute by adding it to the <WindowsEnvironmentVariables> configuration section:
 
 ```xml
-    <ReadWindowsAttributes>
+    <ReadWindowsAttributes >
       <WindowsEnvironmentVariables>
         <EnvironmentVariable Name="architecture" Value="PROCESSOR_ARCHITECTURE"/>
       </WindowsEnvironmentVariables>
